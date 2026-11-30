@@ -1,0 +1,11 @@
+**
+!CMakeLists.txt
+!main.cpp
+!catalog/
+!catalog/**
+!third_party/
+!third_party/**
+!tests/
+!tests/**
+**/__pycache__/
+**/.env*
