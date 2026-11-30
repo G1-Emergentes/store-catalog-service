@@ -24,6 +24,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates libjsoncpp25 libpq5 libssl3t64 libuuid1 zlib1g \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
+RUN install -d -o 10001 -g 10001 uploads
 COPY --from=build /build/store-catalog-service ./store-catalog-service
 USER 10001
 ENV STORE_CATALOG_HOST=0.0.0.0
